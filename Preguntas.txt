@@ -1,6 +1,7 @@
 1. ¿Qué es Git?
 
-Git es un sistema de control que permite realiza un seguimiento de los cambios en los archivos, es útil cuando varias personas están haciendo cambios en los mismos archivos al mismo tiempo manteniendo un historial completo de los cambios que hizo cada persona.
+Git es un sistema de control que permite realiza un seguimiento de los cambios en los archivos, es útil cuando varias personas están haciendo cambios en los mismos archivos 
+al mismo tiempo manteniendo un historial completo de los cambios que hizo cada persona.
 
 ¿Para que sirve?
 
@@ -45,5 +46,6 @@ Git es un sistema de control que permite realiza un seguimiento de los cambios e
 
 5. ¿Qué es una branch?
 
-Las (branch) o (ramas) son espacios de trabajo aislados donde podemos experimentar, construir y probar cambios sin que tengan efecto en nuestro código principal, cada una posee su propio historial de cambios realizados.
+Las (branch) o (ramas) son espacios de trabajo aislados donde podemos experimentar, construir y probar cambios sin que tengan efecto en nuestro código principal, cada una posee su 
+propio historial de cambios realizados.
 Cuando ya estamos satisfechos con los cambios que hicimos en una "brach" pordemos unirla de forma segura al proyecto principal sin tener pena de que se nos arruine por un mal código.
