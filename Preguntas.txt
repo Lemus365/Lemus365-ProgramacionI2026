@@ -1,0 +1,49 @@
+1. ¿Qué es Git?
+
+Git es un sistema de control que permite realiza un seguimiento de los cambios en los archivos, es útil cuando varias personas están haciendo cambios en los mismos archivos al mismo tiempo manteniendo un historial completo de los cambios que hizo cada persona.
+
+¿Para que sirve?
+
+    - Seguimiento de cambios en el código.
+
+    - Colaboración en proyectos de software al mismo tiempo y luego fusionar sus cambios para crear una versión final.
+
+    - Revisión de código, lo usan normalmente cuando estás trabajando varias personas para que peudan compartir sus cambios.
+
+
+2. Comandos más importantes de Git y para qué sirven
+
+    - git init	                           Inicia un repositorio nuevo.
+    - git log	                           Muestra historial de commits.
+    - git status	                       Muestra el estado de los archivos.
+    - git add "nombre del archivo"	       Agrega archivos al repositorio.
+    - git commit -m "mensaje"	           Guarda cambios con un mensaje.
+    - git push	                           Envía cambios al repositorio.
+    - git pull	                           Descarga los cambios más recientes del repositorio.
+    - git branch	                       Crea ramas.
+    - git checkout <rama>	               Poder cambiar entre ramas.
+
+
+3. Diferencia entre Git y GitHub
+
+- Git	
+    - Es una herramienta
+    - Funciona localmente
+    - Controla versiones
+
+- GitHub
+    - Es una plataforma en la nube
+    - Permite alojar repositorios en línea
+    Facilita colaboración y respaldo
+
+
+4. Comandos para subir cambios a un repositorio
+
+    1. git add      Prepara o guarda los archivos
+    2. git commit   Guarda los archivos en la carpeta
+    3. git push     Los sube al repositorio de GitHub
+
+5. ¿Qué es una branch?
+
+Las (branch) o (ramas) son espacios de trabajo aislados donde podemos experimentar, construir y probar cambios sin que tengan efecto en nuestro código principal, cada una posee su propio historial de cambios realizados.
+Cuando ya estamos satisfechos con los cambios que hicimos en una "brach" pordemos unirla de forma segura al proyecto principal sin tener pena de que se nos arruine por un mal código.
